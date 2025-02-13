@@ -226,4 +226,239 @@ This document provides an organized overview of all scripts in **Tanklike**, cat
 
 ---
 
+---
 
+## **5. Procedural Level Generation**
+### **5.1. Core Level System**
+- `LevelGenerator.cs`
+- `LevelData.cs`
+- `GameplayRoomGenerator.cs`
+- `RoomsBuilder.cs`
+- `WaveData.cs`
+- `LevelType.cs`
+- `WallTile.cs`
+- `GroundTile.cs`
+
+### **5.2. Map Maker & Tools**
+- `MapMaker.cs`
+- `MapMakerBrushSizeButton.cs`
+- `MapMakerCameraControl.cs`
+- `MapMakerDimensionsTextBox.cs`
+- `MapMakerManager.cs`
+- `MapMakerMirrorButton.cs`
+- `MapMakerMirroringController.cs`
+- `MapMakerRoomGenerator.cs`
+- `MapMakerSelector.cs`
+- `MapMakerUI.cs`
+- `MapSaver.cs`
+- `MapTileStyler.cs`
+- `MapTiles_SO.cs`
+- `TileData.cs`
+- `TileData_Gate.cs`
+- `TileData_New.cs`
+- `TileParent.cs`
+- `GressArranger.cs`
+- `MapMakerGateArranger.cs`
+- `MapMakerSpawnPointArranger.cs`
+- `MapMakerWallArranger.cs`
+- `OverlaysArranger.cs`
+- `TilesArranger.cs`
+- `GrassProp.cs`
+- `BaseTilesPainter.cs`
+- `DestructibleWallsPainter.cs`
+- `DroppersPainter.cs`
+- `EnemiesPainter.cs`
+- `ExplosivesPainter.cs`
+- `GrassPainter.cs`
+- `RoomPainter.cs`
+- `MapEditorDisplayColors.cs`
+
+---
+
+## **6. UI & HUD Systems**
+### **6.1. Core UI System**
+- `HUDController.cs`
+- `HealthBar.cs`
+- `JumpBar.cs`
+- `CrossHairVisuals.cs`
+- `MinimapManager.cs`
+- `PauseMenuManager.cs`
+- `MainMenuUIController.cs`
+- `PlayerHUD.cs`
+- `PlayerStatsModifiersDisplayer.cs`
+- `StatIconReference.cs`
+- `PlayerNotificationController.cs`
+- `HUDSkillIcon.cs`
+- `SlantedBar.cs`
+- `SegmentedBar.cs`
+- `DamageScreenUIController.cs`
+- `ResizableBar.cs`
+- `SlantedHealthBar.cs`
+
+### **6.2. Menu & Interaction**
+- `ConfirmPanel.cs`
+- `EffectsUIController.cs`
+- `FadeUIController.cs`
+- `SkillTreesManager.cs`
+- `SkillsConnectedCell.cs`
+- `SkillTreeAdditionalCellsGenerator.cs`
+- `SkillTreeBranchBuilder.cs`
+- `SkillTreeInfoDisplayer.cs`
+- `SkillTreeUpgradeCell.cs`
+- `SkillTreeUIDisplayer.cs`
+- `SkillTreeViewModel.cs`
+- `SkillTreeRandomSkillMenuController.cs`
+- `SkillTreeUpgradesController.cs`
+- `SkillTreePrefab.cs`
+- `SkillTreeHolder.cs`
+- `SkillTreeHolderEditor.cs`
+- `SkillTreeLine.cs`
+- `SkillTreeLinePreset.cs`
+- `SkillTreeCell.cs`
+- `SkillTreeCellPreset.cs`
+- `SkillTreeCellEditor.cs`
+- `SwappableCell.cs`
+- `SwappableSkillsSelector.cs`
+- `SwappablesNavigatable.cs`
+- `UICell.cs`
+- `ICell.cs`
+- `SkillHolderCell.cs`
+- `SkillOptionCell.cs`
+- `WorkshopToolsNavigatable.cs`
+- `WorkshopToolHolder.cs`
+- `WorkshopController.cs`
+- `Workshop_InteractableArea.cs`
+- `Shop_InteractableArea.cs`
+- `BossGate_InteractableArea.cs`
+- `InteractableArea.cs`
+- `InteractableMenu.cs`
+- `InteractableTextBox.cs`
+- `InteractableFeedback.cs`
+- `InteractableMenuButton.cs`
+- `InteractableMenuNavigatable.cs`
+
+---
+
+## **7. Game Tools & Debugging**
+### **7.1. Editor & Debugging**
+- `DebugTools.cs`
+- `GameEditor.cs`
+- `GameEditorData.cs`
+- `CustomScriptTemplate.cs`
+- `SkillTreeCellEditor.cs`
+- `CustomEditorJobController.cs`
+- `CustomCLITool.cs`
+- `SetValueForCollectionElementsCommand.cs`
+- `GarbageCollectorCleaner.cs`
+- `ReadOnlyPropertyDrawer.cs`
+- `GridAssignerEditor.cs`
+- `LevelGeneratorEditor.cs`
+- `RoomPainterEditor.cs`
+- `LaserRenderer_Editor.cs`
+- `MapTileEditor.cs`
+- `WaveDataEditor.cs`
+- `EnemiesGameEditorPage.cs`
+- `ScenesGameEditorPage.cs`
+- `MainGameEditorPage.cs`
+- `LevelGameEditorPage.cs`
+- `PlayerGameEditorPage.cs`
+- `BaseGameEditorPage.cs`
+- `EGameEditorPageTag.cs`
+- `CheatsManager.cs`
+- `Cheat.cs`
+- `CheatButton.cs`
+- `CheatCell.cs`
+- `CheatsParent.cs`
+- `Cheat_AddBossKey.cs`
+- `Cheat_AddSkillPoints.cs`
+- `Cheat_Boost.cs`
+- `Cheat_ChargeSuper.cs`
+- `Cheat_CoinsRefill.cs`
+- `Cheat_DestroyEnemies.cs`
+- `Cheat_Invincibility.cs`
+- `Cheat_KillPlayer.cs`
+- `Cheat_RefillEnergy.cs`
+- `Cheat_ReplenishHealth.cs`
+- `Cheat_RevivePlayer.cs`
+- `Cheat_SpawnWorkshop.cs`
+- `Cheat_TakeDamage.cs`
+- `Cheat_ToggleSuper.cs`
+- `PlaytestCheats.cs`
+
+### **7.2. Object Pooling & Optimization**
+- `PoolingManager.cs`
+- `PoolObject.cs`
+- `PoolObjectLoader.cs`
+- `PoolableParticlesReference.cs`
+- `GarbageCollectorCleaner.cs`
+
+---
+
+## **8. Miscellaneous (Others)**
+These scripts have ambiguous names or unknown functionality.
+- `SerializableDictionary.cs`
+- `BlackboardKey.cs`
+- `BlackboardVariablesContainer.cs`
+- `ExposedBoolDisplay.cs`
+- `ExposedColorDisplay.cs`
+- `ExposedFloatDisplay.cs`
+- `ExposedGameObjectDisplay.cs`
+- `ExposedIntDisplay.cs`
+- `ExposedScriptableObjectDisplay.cs`
+- `ExposedStringDisplay.cs`
+- `ExposedVariableDisplay.cs`
+- `ExposedVector2Display.cs`
+- `ExposedVector3Display.cs`
+- `BoolExposedProperty.cs`
+- `ColorExposedProperty.cs`
+- `ExposedProperty.cs`
+- `FloatExposedProperty.cs`
+- `GameObjectExposedProperty.cs`
+- `IntExposedProperty.cs`
+- `ScriptableObjectExposedProperty.cs`
+- `StringExposedProperty.cs`
+- `Vector2ExposedProperty.cs`
+- `Vector3ExposedProperty.cs`
+- `Empty.cs`
+- `Brock.cs`
+- `NoneDeflections.cs`
+- `IManager.cs`
+- `AllowCreationIfNull.cs`
+- `ChanceSelector.cs`
+- `WorkshopSpawnBasedOnPlayersNumber.cs`
+- `AmmunationData.cs`
+- `Clonable.cs`
+- `Constants.cs`
+- `Singleton.cs`
+- `StateMachine.cs`
+- `ReportManager.cs`
+- `HierarchyIcon.cs`
+- `ParticlesChildDetacher.cs`
+- `UnitParts.cs`
+- `TankBody.cs`
+- `TankCarrier.cs`
+- `TankTurret.cs`
+- `VanguardAdditionalInfo.cs`
+- `SummonAIController.cs`
+- `SummonMovement.cs`
+- `SummonShooter.cs`
+- `SummonStateType.cs`
+- `SummonAttackState.cs`
+- `SummonFollowState.cs`
+- `SummonIdleState.cs`
+- `SummonMoveState.cs`
+- `SummonStandbyState.cs`
+- `Break.cs`
+- `ComponentsBreak.cs`
+- `CustomDebugger.cs`
+- `Debugger.cs`
+- `Helper.cs`
+- `LookAtCamera.cs`
+- `Pool.cs`
+- `ReadOnlyProperty.cs`
+- `AssetUtils.cs`
+- `BreakEditor.cs`
+- `ComponentsBreakEditor.cs`
+- `SerializedPropertiesHelper.cs`
+
+---
