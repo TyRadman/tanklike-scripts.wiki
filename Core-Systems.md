@@ -149,7 +149,31 @@ This document provides an organized overview of all scripts in **Tanklike**, cat
 - `ToolBarMenuView.cs`
 - `CustomBlackboard.cs`
 
-### **2.4. Behavior Tree Node Views**
+### **2.4 Behavior Tree Blackboard**
+- `BlackboardKey.cs`
+- `BlackboardVariablesContainer.cs`
+- `ExposedBoolDisplay.cs`
+- `ExposedColorDisplay.cs`
+- `ExposedFloatDisplay.cs`
+- `ExposedGameObjectDisplay.cs`
+- `ExposedIntDisplay.cs`
+- `ExposedScriptableObjectDisplay.cs`
+- `ExposedStringDisplay.cs`
+- `ExposedVariableDisplay.cs`
+- `ExposedVector2Display.cs`
+- `ExposedVector3Display.cs`
+- `BoolExposedProperty.cs`
+- `ColorExposedProperty.cs`
+- `ExposedProperty.cs`
+- `FloatExposedProperty.cs`
+- `GameObjectExposedProperty.cs`
+- `IntExposedProperty.cs`
+- `ScriptableObjectExposedProperty.cs`
+- `StringExposedProperty.cs`
+- `Vector2ExposedProperty.cs`
+- `Vector3ExposedProperty.cs`
+
+### **2.5. Behavior Tree Node Views**
 - `ActionNodeView.cs`
 - `CompositeNodeView.cs`
 - `DecorateNodeView.cs`
@@ -397,28 +421,6 @@ This document provides an organized overview of all scripts in **Tanklike**, cat
 ## **8. Miscellaneous (Others)**
 These scripts have ambiguous names or unknown functionality.
 - `SerializableDictionary.cs`
-- `BlackboardKey.cs`
-- `BlackboardVariablesContainer.cs`
-- `ExposedBoolDisplay.cs`
-- `ExposedColorDisplay.cs`
-- `ExposedFloatDisplay.cs`
-- `ExposedGameObjectDisplay.cs`
-- `ExposedIntDisplay.cs`
-- `ExposedScriptableObjectDisplay.cs`
-- `ExposedStringDisplay.cs`
-- `ExposedVariableDisplay.cs`
-- `ExposedVector2Display.cs`
-- `ExposedVector3Display.cs`
-- `BoolExposedProperty.cs`
-- `ColorExposedProperty.cs`
-- `ExposedProperty.cs`
-- `FloatExposedProperty.cs`
-- `GameObjectExposedProperty.cs`
-- `IntExposedProperty.cs`
-- `ScriptableObjectExposedProperty.cs`
-- `StringExposedProperty.cs`
-- `Vector2ExposedProperty.cs`
-- `Vector3ExposedProperty.cs`
 - `Empty.cs`
 - `Brock.cs`
 - `NoneDeflections.cs`
